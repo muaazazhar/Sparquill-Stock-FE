@@ -45,9 +45,7 @@ const AdminDashboard = () => {
           title={"Employees"}
           amount={userData?.totalCount ? userData.totalCount : "0"}
           info={`${
-            userData?.currentMonthCount?.count
-              ? userData.currentMonthCount.count
-              : "0"
+            userData?.currentMonthCount ?? "0"
           } New Employees added this month`}
           color={"success"}
         />
@@ -55,9 +53,7 @@ const AdminDashboard = () => {
           title={"Inventory Items"}
           amount={itemData?.totalCount ? itemData.totalCount : "0"}
           info={`${
-            itemData?.currentMonthCount?.count
-              ? itemData.currentMonthCount.count
-              : "0"
+            itemData?.currentMonthCount ?? "0"
           } New Items added this month`}
           color={"success"}
         />
@@ -65,7 +61,7 @@ const AdminDashboard = () => {
           title={"Vendors"}
           amount={vendorData?.totalCount ? vendorData.totalCount : "0"}
           info={`${
-            vendorData?.currentMonthCount ? vendorData.currentMonthCount : "0"
+            vendorData?.currentMonthCount ?? "0"
           } New Vendors added this month`}
           color={"success"}
         />
@@ -73,9 +69,7 @@ const AdminDashboard = () => {
           title={"Categories"}
           amount={categoryData?.totalCount ? categoryData.totalCount : "0"}
           info={`${
-            categoryData?.currentMonthCount?.count
-              ? categoryData.currentMonthCount.count
-              : "0"
+            categoryData?.currentMonthCount ?? "0"
           } New Categories added this month`}
           color={"success"}
         />

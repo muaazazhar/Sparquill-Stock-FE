@@ -19,7 +19,7 @@ import {
   searchStyles,
 } from "./styles";
 import Tables from "../../Components/Shared/Tables/Tables";
-import { InventoryLabel } from "../../Constant/tablesData";
+import { InventoryKeys, InventoryLabel } from "../../Constant/tablesData";
 import { useNavigate } from "react-router-dom";
 import Select from "../../Components/Shared/Select/Select";
 import { useDispatch, useSelector } from "react-redux";
@@ -145,6 +145,7 @@ export default function Inventory() {
       <Divider sx={divider} />
       <Tables
         label={InventoryLabel}
+        keys={InventoryKeys}
         rowsPerPage={10}
         viewRoute={"details/"}
         data={itemData?.items ? itemData.items : []}

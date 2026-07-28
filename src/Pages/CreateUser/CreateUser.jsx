@@ -72,7 +72,7 @@ const CreateUser = ({ user }) => {
         updateAccessRequest({ id: accessRequestId, status: "Fulfilled" })
       );
     }
-    navigate("/user");
+    navigate(userValidation.role === Role.SuperAdmin ? "/admins" : "/employees");
   };
   return (
     <Box

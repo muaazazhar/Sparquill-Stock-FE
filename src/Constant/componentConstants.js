@@ -2,7 +2,7 @@
 const superAdminRoutes = [
     { label: "Dashboard", path: "/dashboard" },
     { label: "Organizations", path: "/organizations" },
-    { label: "Admins", path: "/user" },
+    { label: "Admins", path: "/admins" },
     { label: "Access requests", path: "/access-requests" },
     { label: "Complaints", path: "/complaints" },
   ],
@@ -11,7 +11,7 @@ const superAdminRoutes = [
     { label: "Departments", path: "/departments" },
     { label: "Inventory", path: "/inventory" },
     { label: "Categories", path: "/categories" },
-    { label: "Employees", path: "/user" },
+    { label: "Employees", path: "/employees" },
     { label: "Access requests", path: "/access-requests" },
     { label: "Requests", path: "/requests" },
     { label: "Returns", path: "/returns" },

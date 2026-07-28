@@ -5,14 +5,31 @@ import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import { Avatar, Box, Button, Pagination, Typography } from "@mui/material";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./tables.css";
 import { noRecord, statusIcon, statusText } from "./styles";
 import CircleIcon from "@mui/icons-material/Circle";
 
+function resolveColumnKeys(keys, safeData) {
+  if (Array.isArray(keys) && keys.length > 0) {
+    return keys;
+  }
+  if (!safeData.length) {
+    return [];
+  }
+  return Object.keys(
+    safeData.reduce(
+      (best, row) =>
+        Object.keys(row).length > Object.keys(best).length ? row : best,
+      safeData[0]
+    )
+  );
+}
+
 export default function Tables({
   label,
+  keys,
   rowsPerPage,
   hidden,
   viewRoute,
@@ -27,6 +44,10 @@ export default function Tables({
   let round = 0;
   let count = 0;
   const safeData = Array.isArray(data) ? data : [];
+  const columnKeys = useMemo(
+    () => resolveColumnKeys(keys, Array.isArray(data) ? data : []),
+    [keys, data]
+  );
 
   if (safeData.length / rowsPerPage < 1) {
     count = 1;
@@ -40,13 +61,13 @@ export default function Tables({
   }
 
   useEffect(() => {
-    if (label.includes("Image")) {
+    if (label.includes("Image") || columnKeys.includes("photo")) {
       setImage(true);
     } else {
       setImage(false);
     }
     setGenTable(safeData.length > 0);
-  }, [data, label, safeData.length]);
+  }, [data, label, safeData.length, columnKeys]);
 
   const handlePageChange = (event, value) => {
     setPage(value);
@@ -73,7 +94,7 @@ export default function Tables({
     if (typeof val === "string" && val.length > 50) {
       return `${val.slice(0, 50)} ......`;
     }
-    if (val === null || val === undefined) {
+    if (val === null || val === undefined || val === "") {
       return "-";
     }
     return val;
@@ -88,7 +109,7 @@ export default function Tables({
               <TableHead className="table-head">
                 <TableRow>
                   {label.map((item) => (
-                    <TableCell key={item} id="table-cell" align="center">
+                    <TableCell key={item} className="table-cell" align="center">
                       {item}
                     </TableCell>
                   ))}
@@ -102,19 +123,22 @@ export default function Tables({
                   )
                   .map((row, i) => (
                     <TableRow key={row.id || i}>
-                      {Object.entries(row).map(([key, val], index) => (
-                        <TableCell key={`${key}-${index}`} align="center">
-                          {index === 1 && image ? (
-                            <Avatar
-                              src={val ? val.toString() : ""}
-                              sx={{ ml: "33%" }}
-                              alt=""
-                            />
-                          ) : (
-                            renderCell(key, val)
-                          )}
-                        </TableCell>
-                      ))}
+                      {columnKeys.map((key, index) => {
+                        const val = row[key];
+                        return (
+                          <TableCell key={`${key}-${index}`} align="center">
+                            {(key === "photo" || (index === 1 && image)) ? (
+                              <Avatar
+                                src={val ? val.toString() : ""}
+                                sx={{ ml: "33%" }}
+                                alt=""
+                              />
+                            ) : (
+                              renderCell(key, val)
+                            )}
+                          </TableCell>
+                        );
+                      })}
                       {view && (
                         <TableCell align="center">
                           <Button
@@ -158,4 +182,5 @@ Tables.defaultProps = {
   hidden: false,
   view: true,
   routeQueryString: "",
+  keys: undefined,
 };

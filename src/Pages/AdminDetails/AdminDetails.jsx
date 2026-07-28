@@ -55,7 +55,7 @@ const AdminDetails = () => {
           </Box>
           <Menu open={open} anchorEl={anchorEl} onClose={handleClose}>
             <MenuItem>
-              <Button startIcon={<EditOutlinedIcon />} onClick={()=>{navigate('/user/edit/'+id)}}>Edit</Button>
+              <Button startIcon={<EditOutlinedIcon />} onClick={()=>{navigate('/admins/edit/'+id)}}>Edit</Button>
             </MenuItem>
             <Divider />
             <MenuItem>

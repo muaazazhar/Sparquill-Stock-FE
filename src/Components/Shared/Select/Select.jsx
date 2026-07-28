@@ -25,6 +25,8 @@ const Select = ({
   const isRequired = required ?? !allowClear;
   const selectedValue =
     defaultValue === undefined || defaultValue === null ? "" : defaultValue;
+  // Avoid floating label overlapping renderValue ("All"/selected) when clearable.
+  const fieldLabel = allowClear ? undefined : label;
 
   const handleDataChange = (e) => {
     if (setFormData) {
@@ -51,10 +53,11 @@ const Select = ({
               variant="outlined"
               sx={selectStyles}
               value={selectedValue}
-              label={label}
+              label={fieldLabel}
               onChange={onChange ? onChange : handleDataChange}
               name={name || label}
               disabled={disabled}
+              inputProps={{ "aria-label": label }}
               SelectProps={{
                 displayEmpty: allowClear,
                 renderValue: (selected) => {

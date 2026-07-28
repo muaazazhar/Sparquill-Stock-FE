@@ -43,6 +43,7 @@ import EditVendor from "../../Pages/EditVendor/EditVendor";
 import AddNewSubCategory from "../../Pages/AddNewSubCategory/AddNewSubCategory";
 import Register from "../../Pages/Register/Register";
 import AccessRequests from "../../Pages/AccessRequests/AccessRequests";
+import UserListRedirect from "./UserListRedirect";
 import { Role } from "../../Constant/componentConstants";
 
 function Router() {
@@ -60,12 +61,20 @@ function Router() {
           <Route path="requests/details/:id" element={<RequestDetails />} />
         </Route>
         <Route element={<Protected allowedRoles={[ Role.SuperAdmin, Role.Admin]} />}>
-          <Route path="user" element={<Users />} />
+          <Route path="user" element={<UserListRedirect />} />
           <Route path="user/edit/:id" element={<EditUser />} />
           <Route path="user/admins/details/:id" element={<AdminDetails />} />
           <Route path="user/employees/details/:id" element={<EmployeeDetails />} />
           <Route path="user/admin/create" element={<CreateUser user={"Admin's"}/>} />
           <Route path="user/employee/create" element={<CreateUser user={"Employee's"}/>} />
+          <Route path="admins" element={<Users />} />
+          <Route path="admins/edit/:id" element={<EditUser />} />
+          <Route path="admins/details/:id" element={<AdminDetails />} />
+          <Route path="admins/create" element={<CreateUser user={"Admin's"}/>} />
+          <Route path="employees" element={<Users />} />
+          <Route path="employees/edit/:id" element={<EditUser />} />
+          <Route path="employees/details/:id" element={<EmployeeDetails />} />
+          <Route path="employees/create" element={<CreateUser user={"Employee's"}/>} />
           <Route path="access-requests" element={<AccessRequests />} />
         </Route>
         <Route element={<Protected allowedRoles={[Role.SuperAdmin]}/>}>

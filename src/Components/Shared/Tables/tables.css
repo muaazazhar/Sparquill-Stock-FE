@@ -19,11 +19,19 @@
 }
 
 .table-head {
-  background-color: var(--nl-color-primary);
+  background-color: var(--nl-color-primary) !important;
 }
 
-#table-cell {
-  color: #ffffff;
+.table-head .table-cell,
+.table-head .MuiTableCell-root {
+  color: #ffffff !important;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.4;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  overflow: visible;
+  vertical-align: middle;
 }
 
 .pagination {

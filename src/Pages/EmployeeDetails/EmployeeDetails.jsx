@@ -63,7 +63,7 @@ const EmployeeDetails = () => {
               <Button
                 startIcon={<EditOutlinedIcon />}
                 onClick={() => {
-                  navigate("/user/edit/" + id);
+                  navigate("/employees/edit/" + id);
                 }}
               >
                 Edit
@@ -76,7 +76,7 @@ const EmployeeDetails = () => {
                 color="error"
                 onClick={() => {
                   dispatch(deleteUser(id));
-                  navigate("/user");
+                  navigate("/employees");
                 }}
               >
                 Delete

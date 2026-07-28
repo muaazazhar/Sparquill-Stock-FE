@@ -71,8 +71,8 @@ const AccessRequests = () => {
 
   const createUserPath =
     userValidation.role === Role.SuperAdmin
-      ? "/user/admin/create"
-      : "/user/employee/create";
+      ? "/admins/create"
+      : "/employees/create";
 
   return (
     <Box sx={mainDiv}>

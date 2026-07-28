@@ -148,7 +148,17 @@ export function createNovalithMuiTheme(mode = "light") {
       MuiTableHead: {
         styleOverrides: {
           root: {
-            backgroundColor: isDark ? colors.surfaceDark : colors.background,
+            backgroundColor: colors.primary,
+            "& .MuiTableCell-root": {
+              color: "#FFFFFF",
+              fontWeight: 600,
+              whiteSpace: "nowrap",
+              lineHeight: 1.4,
+              paddingTop: 14,
+              paddingBottom: 14,
+              overflow: "visible",
+              verticalAlign: "middle",
+            },
           },
         },
       },
