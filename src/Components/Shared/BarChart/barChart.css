@@ -1,0 +1,32 @@
+.barchart-cell {
+  width: 10%;
+}
+
+.nl-barchart {
+  background: var(--nl-color-surface);
+}
+
+.nl-barchart .google-visualization-tooltip {
+  background: var(--nl-color-surface) !important;
+  color: var(--nl-color-text-primary) !important;
+  border: 1px solid var(--nl-color-border) !important;
+  box-shadow: var(--nl-shadow-md) !important;
+}
+
+/* Classic Google Charts paints a white SVG rect behind the plot */
+.nl-barchart--dark svg > rect[fill="#ffffff"],
+.nl-barchart--dark svg > rect[fill="#fff"],
+.nl-barchart--dark svg > rect[fill="white"],
+.nl-barchart--dark svg > rect[fill="#FFFFFF"] {
+  fill: var(--nl-color-surface) !important;
+}
+
+.nl-barchart--dark svg text {
+  fill: var(--nl-color-text-secondary) !important;
+}
+
+.nl-barchart--dark svg [stroke="#cccccc"],
+.nl-barchart--dark svg [stroke="#bdbdbd"],
+.nl-barchart--dark svg [stroke="#e0e0e0"] {
+  stroke: var(--nl-color-border) !important;
+}

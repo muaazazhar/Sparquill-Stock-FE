@@ -1,0 +1,33 @@
+.nf-home {
+  min-height: 100vh;
+  background: var(--nl-color-background);
+}
+
+.nf-home__panel {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+
+.nf-home__card {
+  background: var(--nl-color-surface);
+  border: 1px solid var(--nl-color-border);
+  border-radius: var(--nl-radius-2xl);
+  padding: 24px;
+  box-shadow: var(--nl-shadow-sm);
+}
+
+.nf-home__card--primary {
+  grid-column: 1 / -1;
+  background: var(--nl-color-primary);
+  color: #ffffff;
+  border: none;
+  min-height: 200px;
+  box-shadow: var(--nl-shadow-md);
+}
+
+@media (max-width: 900px) {
+  .nf-home__panel {
+    grid-template-columns: 1fr;
+  }
+}

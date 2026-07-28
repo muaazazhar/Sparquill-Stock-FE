@@ -1,0 +1,134 @@
+/* Novalith shared component styles — consume via class names or copy into products */
+
+.nl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--nl-space-2);
+  min-height: 40px;
+  padding: 0 var(--nl-space-4);
+  border-radius: var(--nl-radius-md);
+  border: 1px solid transparent;
+  font-family: var(--nl-font-body);
+  font-weight: 600;
+  font-size: var(--nl-text-sm);
+  cursor: pointer;
+  transition: background var(--nl-motion-fast) var(--nl-motion-ease),
+    box-shadow var(--nl-motion-fast) var(--nl-motion-ease),
+    transform var(--nl-motion-fast) var(--nl-motion-ease);
+}
+
+.nl-btn--primary {
+  background: var(--nl-color-primary);
+  color: #fff;
+}
+
+.nl-btn--primary:hover {
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.18);
+  transform: translateY(-1px);
+}
+
+.nl-btn--secondary {
+  background: transparent;
+  color: var(--nl-color-text-primary);
+  border-color: var(--nl-color-border);
+}
+
+.nl-btn--ghost {
+  background: transparent;
+  color: var(--nl-color-text-secondary);
+}
+
+.nl-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 var(--nl-space-3);
+  border-radius: var(--nl-radius-md);
+  border: 1px solid var(--nl-color-border);
+  background: var(--nl-color-surface);
+  color: var(--nl-color-text-primary);
+  font-family: var(--nl-font-body);
+  transition: box-shadow var(--nl-motion-fast) var(--nl-motion-ease),
+    border-color var(--nl-motion-fast) var(--nl-motion-ease);
+}
+
+.nl-input:focus {
+  outline: none;
+  border-color: var(--nl-color-primary);
+  box-shadow: var(--nl-shadow-focus);
+}
+
+.nl-card {
+  background: var(--nl-color-surface);
+  border: 1px solid var(--nl-color-border);
+  border-radius: var(--nl-radius-lg);
+  box-shadow: var(--nl-shadow-sm);
+  padding: var(--nl-space-6);
+}
+
+.nl-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--nl-color-border);
+  border-radius: var(--nl-radius-lg);
+  overflow: hidden;
+  background: var(--nl-color-surface);
+}
+
+.nl-table th {
+  text-align: left;
+  padding: var(--nl-space-3) var(--nl-space-4);
+  background: var(--nl-color-background);
+  color: var(--nl-color-text-secondary);
+  font-size: var(--nl-text-sm);
+  font-weight: 600;
+}
+
+.nl-table td {
+  padding: var(--nl-space-3) var(--nl-space-4);
+  border-top: 1px solid var(--nl-color-border);
+  font-size: var(--nl-text-sm);
+}
+
+.nl-table tr:hover td {
+  background: rgba(37, 99, 235, 0.03);
+}
+
+.nl-modal {
+  background: var(--nl-color-surface);
+  border-radius: var(--nl-radius-xl);
+  box-shadow: var(--nl-shadow-lg);
+  border: 1px solid var(--nl-color-border);
+  padding: var(--nl-space-6);
+}
+
+.nl-toast {
+  border-radius: var(--nl-radius-md);
+  box-shadow: var(--nl-shadow-md);
+  border: 1px solid var(--nl-color-border);
+  background: var(--nl-color-surface);
+  padding: var(--nl-space-3) var(--nl-space-4);
+  font-size: var(--nl-text-sm);
+}
+
+.nl-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--nl-color-border) 0%,
+    #f1f5f9 50%,
+    var(--nl-color-border) 100%
+  );
+  background-size: 200% 100%;
+  animation: nl-shimmer 1.2s ease-in-out infinite;
+  border-radius: var(--nl-radius-sm);
+}
+
+@keyframes nl-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

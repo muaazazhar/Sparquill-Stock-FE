@@ -1,0 +1,8 @@
+.admin-all-link {
+  text-decoration: none;
+  color: var(--nl-color-text-secondary);
+}
+
+.admin-all-link:hover {
+  color: var(--nl-color-text-primary);
+}

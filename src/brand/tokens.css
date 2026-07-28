@@ -1,0 +1,79 @@
+:root {
+  /* Brand */
+  --nl-company: "Novalith Labs";
+  --nl-product: "NovaFlow";
+
+  /* Color */
+  --nl-color-primary: #2563eb;
+  --nl-color-secondary: #7c3aed;
+  --nl-color-accent: #06b6d4;
+  --nl-color-success: #10b981;
+  --nl-color-warning: #f59e0b;
+  --nl-color-danger: #ef4444;
+  --nl-color-background: #f8fafc;
+  --nl-color-surface: #ffffff;
+  --nl-color-border: #e2e8f0;
+  --nl-color-text-primary: #0f172a;
+  --nl-color-text-secondary: #64748b;
+
+  /* Typography */
+  --nl-font-heading: "Manrope", "Segoe UI", sans-serif;
+  --nl-font-body: "Inter", "Segoe UI", sans-serif;
+  --nl-font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --nl-text-xs: 0.75rem;
+  --nl-text-sm: 0.875rem;
+  --nl-text-base: 1rem;
+  --nl-text-lg: 1.125rem;
+  --nl-text-xl: 1.25rem;
+  --nl-text-2xl: 1.5rem;
+  --nl-text-3xl: 1.875rem;
+  --nl-text-4xl: 2.25rem;
+  --nl-text-5xl: 3rem;
+
+  /* Spacing */
+  --nl-space-1: 0.25rem;
+  --nl-space-2: 0.5rem;
+  --nl-space-3: 0.75rem;
+  --nl-space-4: 1rem;
+  --nl-space-5: 1.25rem;
+  --nl-space-6: 1.5rem;
+  --nl-space-8: 2rem;
+  --nl-space-10: 2.5rem;
+  --nl-space-12: 3rem;
+  --nl-space-16: 4rem;
+
+  /* Radius */
+  --nl-radius-sm: 6px;
+  --nl-radius-md: 10px;
+  --nl-radius-lg: 14px;
+  --nl-radius-xl: 18px;
+  --nl-radius-2xl: 24px;
+
+  /* Shadow */
+  --nl-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --nl-shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --nl-shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --nl-shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.1);
+  --nl-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+
+  /* Motion */
+  --nl-motion-fast: 120ms;
+  --nl-motion-normal: 200ms;
+  --nl-motion-slow: 320ms;
+  --nl-motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"],
+.dark {
+  --nl-color-background: #0f172a;
+  --nl-color-surface: #1e293b;
+  --nl-color-border: #334155;
+  --nl-color-text-primary: #f8fafc;
+  --nl-color-text-secondary: #94a3b8;
+  --nl-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --nl-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --nl-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --nl-shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --nl-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.35);
+}

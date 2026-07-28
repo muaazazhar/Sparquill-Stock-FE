@@ -1,0 +1,50 @@
+.input-fields{
+    display: flex;
+    width: 50%;
+    margin: 2%;
+    align-items: center;
+    justify-content: space-between;   
+}
+.input-fields input{
+    width: 60%;
+    border-radius: 10px;
+    height: 3em;
+    border: 1px solid lightgrey;
+}
+.input-fields .input-with-toggle{
+    position: relative;
+    width: 60%;
+}
+.input-fields .input-with-toggle input{
+    width: 100%;
+    padding-right: 2.5em;
+    box-sizing: border-box;
+}
+.input-fields .password-toggle{
+    position: absolute;
+    right: 0.5em;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25em;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    cursor: pointer;
+}
+.input-fields .password-toggle:hover{
+    color: #0f172a;
+}
+.input-fields textarea{
+    border-radius: 10px;
+    border: 1px solid lightgrey;
+    resize: none;
+}
+@media screen and (max-width: 600px)  {
+    .input-fields{
+        width: auto;
+        margin: 2%;
+    }
+}

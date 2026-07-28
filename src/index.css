@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--nl-font-body);
+  background: var(--nl-color-background);
+  color: var(--nl-color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--nl-font-heading);
+}
+
+a {
+  color: inherit;
+  transition: color var(--nl-motion-fast) var(--nl-motion-ease);
+}
+
+code,
+.mono {
+  font-family: var(--nl-font-mono);
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.16);
+}
