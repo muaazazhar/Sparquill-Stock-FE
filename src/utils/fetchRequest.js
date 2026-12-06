@@ -1,3 +1,4 @@
+import { message as toast } from "antd";
 import { getCookiesData } from "./handleCookies";
 
 export const fetchRequest = async (url, method, body) => {
@@ -24,12 +25,15 @@ export const fetchRequest = async (url, method, body) => {
     const res = await fetch(baseUrl + url, params);
     const data = await res.json().catch(() => ({}));
     if (!res.ok) {
+      // The API refuses every write from a read-only demo login; tell the user wherever it happens.
+      if (res.status === 403 && typeof data.message === "string" && data.message.includes("demo account")) {
+        toast.error({ content: data.message, key: "demo-read-only", duration: 5 });
+      }
       return {
         error: true,
         message:
-          data.message ||
-          (Array.isArray(data.message) ? data.message.join(", ") : null) ||
-          `Request failed (${res.status})`,
+          (Array.isArray(data.message) ? data.message.join(", ") : data.message) ||
+          "Something went wrong. Please try again.",
         ...data,
       };
     }
