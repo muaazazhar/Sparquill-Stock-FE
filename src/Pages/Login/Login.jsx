@@ -51,7 +51,7 @@ const Login = () => {
   return (
     <div className="login-main">
       <Box className="login-panel">
-        <BrandLogo product="novaflow" size={40} />
+        <BrandLogo product="stock" size={40} />
         <Typography sx={{ mt: 3, mb: 1, fontWeight: 800 }} variant="h4">
           Welcome back
         </Typography>

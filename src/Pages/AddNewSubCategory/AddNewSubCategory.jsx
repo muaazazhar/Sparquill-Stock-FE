@@ -108,7 +108,7 @@ const AddNewSubCategory = () => {
             </Button>
             <Button
               variant="contained"
-              color="success"
+              color="primary"
               sx={saveButton}
               form="Category-form"
               type="submit"
@@ -142,7 +142,7 @@ const AddNewSubCategory = () => {
               startIcon={<AddIcon />}
               size="large"
               sx={addButton}
-              color="success"
+              color="primary"
               variant="contained"
               onClick={addSubCategoryInput}
             >

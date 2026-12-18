@@ -1,6 +1,6 @@
-# NovaFlow frontend deployment
+# Sparquill Stock frontend deployment
 
-Deploy the NovaFlow web app (this repo) alongside the NovaFlow API.
+Deploy the Sparquill Stock web app (this repo) alongside the Sparquill Stock API.
 
 ## Services
 
@@ -54,6 +54,6 @@ npm run build
 - [ ] Super Admin dashboard shows organizations and complaint KPIs
 - [ ] Admin login shows inventory and vendor charts
 - [ ] Employee login shows requests and complaints
-- [ ] Browser title and favicon show NovaFlow branding
+- [ ] Browser title and favicon show Sparquill Stock branding
 - [ ] Light / dark toggle persists across refresh
 - [ ] Forgot password emails arrive via Resend

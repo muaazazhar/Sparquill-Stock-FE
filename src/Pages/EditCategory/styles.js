@@ -1,7 +1,7 @@
 const mainDiv = {
     width: "90%",
     backgroundColor: "background.paper",
-    boxShadow: "1px 1px 10px 1px grey",
+    border: 1, borderColor: "divider",
     margin: "auto",
     padding: "1%",
     borderRadius: "10px",
@@ -13,7 +13,7 @@ const mainDiv = {
     right: "12%",
   },
   saveButton = {
-    backgroundColor: "#00A572",
+    backgroundColor: "primary.main",
     position: { md: "absolute", xs: "static" },
     right: "5%",
   }

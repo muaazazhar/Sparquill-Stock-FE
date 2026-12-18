@@ -65,7 +65,7 @@ const EditVendor = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form={"vendor-form"}
           type="submit"

@@ -80,7 +80,7 @@ export default function Tables({
           <CircleIcon
             color={
               val === "Pending"
-                ? "primary"
+                ? "warning"
                 : val === "Approved" || val === "Resolved"
                 ? "success"
                 : "error"
@@ -92,7 +92,7 @@ export default function Tables({
       );
     }
     if (typeof val === "string" && val.length > 50) {
-      return `${val.slice(0, 50)} ......`;
+      return `${val.slice(0, 50).trimEnd()}…`;
     }
     if (val === null || val === undefined || val === "") {
       return "-";

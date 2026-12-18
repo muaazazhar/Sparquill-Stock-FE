@@ -1,6 +1,6 @@
 const mainDiv = {
     width: { md: "95%", xs: "100%" },
-    boxShadow: { md: "0 1px 5px 1px gray", xs: "none" },
+    border: 1, borderColor: "divider",
     margin: "auto",
     backgroundColor: "background.paper",
     borderRadius: "10px",
@@ -28,12 +28,12 @@ const mainDiv = {
     justifyContent: "space-evenly",
   },
   img = {
-    boxShadow: "0 1px 5px 1px gray",
+    border: 1, borderColor: "divider",
     width: {md: "80%", xs: "100%"},
     height: "80%",
   },
   editButton = {
-    backgroundColor: "#00A572",
+    backgroundColor: "primary.main",
     position: { md: "absolute", xs: "static" },
     right: "2%",
     top: "5%",

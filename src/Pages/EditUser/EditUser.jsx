@@ -75,7 +75,7 @@ const EditUser = ({ user }) => {
             </Button>
             <Button
               variant="contained"
-              color="success"
+              color="primary"
               sx={registerSaveButton}
               type="submit"
             >

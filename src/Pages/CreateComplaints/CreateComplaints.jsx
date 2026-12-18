@@ -67,7 +67,7 @@ const CreateComplaint = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form="complaint-form"
           type="submit"

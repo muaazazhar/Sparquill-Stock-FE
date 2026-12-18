@@ -100,7 +100,7 @@ export default function Inventory() {
           <InputBase
             value={search}
             sx={{ textAlign: "center", m: 1 }}
-            placeholder="Search something..."
+            placeholder="Search"
             onChange={handleSearch}
           />
           <IconButton type="button" sx={{ p: "5%" }} color="primary">
@@ -132,14 +132,12 @@ export default function Inventory() {
           startIcon={<AddIcon />}
           size="large"
           sx={addButton}
-          color="success"
           variant="contained"
           onClick={() => {
             navigate("create");
           }}
         >
-          {" "}
-          ADD Item
+          Add item
         </Button>
       </Box>
       <Divider sx={divider} />

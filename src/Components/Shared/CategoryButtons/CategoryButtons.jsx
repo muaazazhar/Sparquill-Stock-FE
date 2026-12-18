@@ -12,7 +12,7 @@ const CategoryButtons = ({id}) => {
   return (
     <TableCell align="center">
       <Button
-        sx={{ color: "#00A572" }}
+        sx={{ color: "primary.main" }}
         startIcon={<AddIcon />}
         onClick={() => {
           navigate("add/"+id);

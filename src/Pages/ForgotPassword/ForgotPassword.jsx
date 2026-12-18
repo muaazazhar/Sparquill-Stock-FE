@@ -53,7 +53,7 @@ const ForgotPassword = () => {
     setError("");
     if (step === 0) {
       if (!formData.email) {
-        setError("Enter the email connected to your NovaFlow account.");
+        setError("Enter the email connected to your Sparquill Stock account.");
         return;
       }
       setWaiting(true);
@@ -89,12 +89,12 @@ const ForgotPassword = () => {
   return (
     <div className="login-main">
       <Box className="login-panel">
-        <BrandLogo product="novaflow" size={40} />
+        <BrandLogo product="stock" size={40} />
         <Typography sx={{ mt: 3, mb: 1, fontWeight: 800 }} variant="h4">
           Reset password
         </Typography>
         <Typography color="text.secondary" sx={{ mb: 3 }}>
-          Recover access to your NovaFlow workspace with a one-time code sent
+          Recover access to your Sparquill Stock workspace with a one-time code sent
           to your email inbox.
         </Typography>
         <Box className="login-form">
@@ -112,7 +112,7 @@ const ForgotPassword = () => {
             <TextField
               fullWidth
               label="Verification code"
-              placeholder="Check your NovaFlow email"
+              placeholder="Check your Sparquill Stock email"
               value={formData.otp}
               disabled={step >= 2}
               onChange={(e) =>

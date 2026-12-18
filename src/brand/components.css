@@ -1,4 +1,4 @@
-/* Novalith shared component styles — consume via class names or copy into products */
+/* Sparquill shared component styles — consume via class names or copy into products */
 
 .nl-btn {
   display: inline-flex;
@@ -24,7 +24,7 @@
 }
 
 .nl-btn--primary:hover {
-  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.18);
+  box-shadow: 0 8px 20px rgba(15, 122, 95, 0.18);
   transform: translateY(-1px);
 }
 
@@ -92,7 +92,7 @@
 }
 
 .nl-table tr:hover td {
-  background: rgba(37, 99, 235, 0.03);
+  background: rgba(15, 122, 95, 0.03);
 }
 
 .nl-modal {
@@ -116,7 +116,7 @@
   background: linear-gradient(
     90deg,
     var(--nl-color-border) 0%,
-    #f1f5f9 50%,
+    #f0eeea 50%,
     var(--nl-color-border) 100%
   );
   background-size: 200% 100%;

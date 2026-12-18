@@ -1,25 +1,25 @@
 :root {
   /* Brand */
-  --nl-company: "Novalith Labs";
-  --nl-product: "NovaFlow";
+  --nl-company: "Sparquill";
+  --nl-product: "Sparquill Stock";
 
   /* Color */
-  --nl-color-primary: #2563eb;
-  --nl-color-secondary: #7c3aed;
-  --nl-color-accent: #06b6d4;
-  --nl-color-success: #10b981;
-  --nl-color-warning: #f59e0b;
-  --nl-color-danger: #ef4444;
-  --nl-color-background: #f8fafc;
+  --nl-color-primary: #0f7a5f;
+  --nl-color-secondary: #52615a;
+  --nl-color-accent: #1f6f8b;
+  --nl-color-success: #2e8540;
+  --nl-color-warning: #b7791f;
+  --nl-color-danger: #c8372d;
+  --nl-color-background: #f7f6f2;
   --nl-color-surface: #ffffff;
-  --nl-color-border: #e2e8f0;
-  --nl-color-text-primary: #0f172a;
-  --nl-color-text-secondary: #64748b;
+  --nl-color-border: #e3e1db;
+  --nl-color-text-primary: #16191d;
+  --nl-color-text-secondary: #5f6368;
 
   /* Typography */
-  --nl-font-heading: "Manrope", "Segoe UI", sans-serif;
-  --nl-font-body: "Inter", "Segoe UI", sans-serif;
-  --nl-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --nl-font-heading: "Host Grotesk", "Segoe UI", sans-serif;
+  --nl-font-body: "Host Grotesk", "Segoe UI", sans-serif;
+  --nl-font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
 
   --nl-text-xs: 0.75rem;
   --nl-text-sm: 0.875rem;
@@ -51,11 +51,11 @@
   --nl-radius-2xl: 24px;
 
   /* Shadow */
-  --nl-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --nl-shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
-  --nl-shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-  --nl-shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.1);
-  --nl-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  --nl-shadow-xs: 0 1px 2px rgba(22, 25, 29, 0.04);
+  --nl-shadow-sm: 0 2px 8px rgba(22, 25, 29, 0.06);
+  --nl-shadow-md: 0 8px 24px rgba(22, 25, 29, 0.08);
+  --nl-shadow-lg: 0 16px 40px rgba(22, 25, 29, 0.1);
+  --nl-shadow-focus: 0 0 0 3px rgba(15, 122, 95, 0.25);
 
   /* Motion */
   --nl-motion-fast: 120ms;
@@ -66,14 +66,14 @@
 
 [data-theme="dark"],
 .dark {
-  --nl-color-background: #0f172a;
-  --nl-color-surface: #1e293b;
-  --nl-color-border: #334155;
-  --nl-color-text-primary: #f8fafc;
-  --nl-color-text-secondary: #94a3b8;
+  --nl-color-background: #16191d;
+  --nl-color-surface: #1f2328;
+  --nl-color-border: #353b43;
+  --nl-color-text-primary: #f7f6f2;
+  --nl-color-text-secondary: #a0a7af;
   --nl-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
   --nl-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
   --nl-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
   --nl-shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
-  --nl-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.35);
+  --nl-shadow-focus: 0 0 0 3px rgba(15, 122, 95, 0.35);
 }

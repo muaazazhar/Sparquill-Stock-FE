@@ -48,7 +48,7 @@ const EmployeeDashboard = () => {
           sx={editButton}
           startIcon={<ModeEditOutlineOutlinedIcon />}
           variant="contained"
-          color="success"
+          color="primary"
           onClick={() => {
             navigate("edit/profile");
           }}

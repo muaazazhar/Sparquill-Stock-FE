@@ -12,7 +12,7 @@ contentDiv = {
     width: {md: "50%", xs: "100%"},
     minHeight: "400px",
     margin: "auto",
-    boxShadow: {md: "1px 0px 10px 1px grey", xs: "none"},
+    border: 1, borderColor: "divider",
     backgroundColor: "background.paper",
     borderRadius: "20px"
 },

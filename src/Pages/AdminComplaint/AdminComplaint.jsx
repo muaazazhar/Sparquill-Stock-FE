@@ -92,7 +92,7 @@ const AdminComplaint = () => {
           <InputBase
             value={search}
             sx={{ textAlign: "center", m: 1 }}
-            placeholder="Search something..."
+            placeholder="Search"
             onChange={handleSearch}
           />
           <IconButton
@@ -116,7 +116,7 @@ const AdminComplaint = () => {
           <Button
             sx={addButton}
             startIcon={<AddIcon />}
-            color="success"
+            color="primary"
             variant="contained"
             onClick={()=>{
                 navigate('create')
@@ -126,17 +126,15 @@ const AdminComplaint = () => {
           </Button>
         )}
       </Box>
-      <Box sx={{ display: "flex" }}>
+      <Box>
         <Tabs
-          orientation="vertical"
           onChange={handleTabChange}
           value={complaintsTable}
-          sx={{ width: "15%" }}
+          sx={{ width: "95%", mx: "auto", mb: 2 }}
         >
           <Tab label="Employees" value={1} />
           <Tab label="Submitted" value={2} />
         </Tabs>
-        <Box sx={{ borderRight: 1, borderColor: "divider", mr: 4 }} />
         {complaintsTable === 1 ? (
           <Box sx={{ display: "flex", flexDirection: "column", width: "100%" }}>
             <Tables

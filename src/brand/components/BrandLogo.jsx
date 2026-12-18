@@ -2,31 +2,31 @@ import { Box, Typography } from "@mui/material";
 import { company, products } from "../tokens";
 
 const marks = {
-  novalith: "/brand/novalith-labs.svg",
-  novaflow: "/brand/novaflow.svg",
-  novacart: "/brand/novacart.svg",
-  novahire: "/brand/novahire.svg",
+  sparquill: "/brand/sparquill.svg",
+  stock: "/brand/stock.svg",
+  shop: "/brand/shop.svg",
+  talent: "/brand/talent.svg",
 };
 
 const wordmarks = {
-  novalith: company.name,
-  novaflow: products.novaflow.name,
-  novacart: products.novacart.name,
-  novahire: products.novahire.name,
+  sparquill: company.name,
+  stock: products.stock.name,
+  shop: products.shop.name,
+  talent: products.talent.name,
 };
 
 /**
- * Shared Novalith ecosystem logo.
- * product: 'novalith' | 'novaflow' | 'novacart' | 'novahire'
+ * Shared Sparquill ecosystem logo.
+ * product: 'sparquill' | 'stock' | 'shop' | 'talent'
  */
 const BrandLogo = ({
-  product = "novaflow",
+  product = "stock",
   size = 36,
   withWordmark = true,
   inverted = false,
 }) => {
-  const src = marks[product] || marks.novaflow;
-  const label = wordmarks[product] || products.novaflow.name;
+  const src = marks[product] || marks.stock;
+  const label = wordmarks[product] || products.stock.name;
 
   return (
     <Box
@@ -43,10 +43,7 @@ const BrandLogo = ({
         alt=""
         width={size}
         height={size}
-        sx={{
-          display: "block",
-          filter: inverted ? "brightness(0) invert(1)" : "none",
-        }}
+        sx={{ display: "block" }}
       />
       {withWordmark && (
         <Box sx={{ lineHeight: 1.05 }}>
@@ -54,29 +51,15 @@ const BrandLogo = ({
             component="span"
             sx={{
               display: "block",
-              fontFamily: '"Manrope", sans-serif',
-              fontWeight: 800,
-              letterSpacing: "-0.04em",
+              fontFamily: '"Host Grotesk", sans-serif',
+              fontWeight: 600,
+              letterSpacing: "-0.02em",
               fontSize: size > 32 ? 20 : 17,
-              color: inverted ? "#F8FAFC" : "text.primary",
+              color: inverted ? "#F7F6F2" : "text.primary",
             }}
           >
             {label}
           </Typography>
-          {product !== "novalith" && (
-            <Typography
-              component="span"
-              sx={{
-                display: "block",
-                fontSize: 11,
-                color: inverted ? "rgba(248,250,252,0.7)" : "text.secondary",
-                fontWeight: 500,
-                mt: 0.25,
-              }}
-            >
-              by {company.shortName}
-            </Typography>
-          )}
         </Box>
       )}
     </Box>

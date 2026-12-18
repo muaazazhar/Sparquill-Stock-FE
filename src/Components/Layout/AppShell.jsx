@@ -74,12 +74,7 @@ const AppShell = ({ children }) => {
         sx={{ px: 2.5, py: 2.5, cursor: "pointer" }}
         onClick={() => navigate("/dashboard")}
       >
-        <BrandLogo product="novaflow" size={34} />
-        <Typography
-          sx={{ mt: 1.25, color: "text.secondary", fontSize: 12, pl: 0.25 }}
-        >
-          {currentProduct.tagline}
-        </Typography>
+        <BrandLogo product="stock" size={34} />
       </Box>
       <List sx={{ px: 1.5, py: 1, flex: 1 }}>
         {pages.map((page, index) => {
@@ -113,9 +108,6 @@ const AppShell = ({ children }) => {
           );
         })}
       </List>
-      <Box sx={{ px: 2.5, py: 2, color: "text.secondary", fontSize: 12 }}>
-        © {new Date().getFullYear()} {company.name}
-      </Box>
     </Box>
   );
 
@@ -132,7 +124,7 @@ const AppShell = ({ children }) => {
           bgcolor: "rgba(255,255,255,0.82)",
           backdropFilter: "blur(12px)",
           "[data-theme='dark'] &": {
-            bgcolor: "rgba(30,41,59,0.82)",
+            bgcolor: "rgba(31, 35, 40,0.82)",
           },
         }}
       >
@@ -150,7 +142,7 @@ const AppShell = ({ children }) => {
             <Typography
               variant="h6"
               sx={{
-                fontFamily: '"Manrope", sans-serif',
+                fontFamily: '"Host Grotesk", sans-serif',
                 fontWeight: 700,
                 letterSpacing: "-0.03em",
               }}
@@ -271,10 +263,7 @@ const AppShell = ({ children }) => {
             gap: 1,
           }}
         >
-          <span>
-            {currentProduct.name} · {company.name}
-          </span>
-          <span>{currentProduct.tagline}</span>
+          <span>© {new Date().getFullYear()} {company.name}</span>
         </Box>
       </Box>
     </Box>

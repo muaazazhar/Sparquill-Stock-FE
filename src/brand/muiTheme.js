@@ -1,15 +1,15 @@
 import { createTheme } from "@mui/material/styles";
 import { colors, radius, shadow, typography } from "./tokens";
 
-export function createNovalithMuiTheme(mode = "light") {
+export function createSparquillMuiTheme(mode = "light") {
   const isDark = mode === "dark";
 
   return createTheme({
     palette: {
       mode,
       primary: {
-        main: colors.primary,
-        contrastText: "#FFFFFF",
+        main: isDark ? "#4FD1AB" : colors.primary,
+        contrastText: isDark ? colors.backgroundDark : "#FFFFFF",
       },
       secondary: {
         main: colors.secondary,
@@ -33,22 +33,22 @@ export function createNovalithMuiTheme(mode = "light") {
       fontFamily: typography.body,
       h1: {
         fontFamily: typography.heading,
-        fontWeight: 800,
+        fontWeight: 600,
         letterSpacing: "-0.04em",
       },
       h2: {
         fontFamily: typography.heading,
-        fontWeight: 750,
+        fontWeight: 600,
         letterSpacing: "-0.03em",
       },
       h3: {
         fontFamily: typography.heading,
-        fontWeight: 700,
+        fontWeight: 600,
         letterSpacing: "-0.02em",
       },
-      h4: { fontFamily: typography.heading, fontWeight: 700 },
-      h5: { fontFamily: typography.heading, fontWeight: 650 },
-      h6: { fontFamily: typography.heading, fontWeight: 650 },
+      h4: { fontFamily: typography.heading, fontWeight: 600 },
+      h5: { fontFamily: typography.heading, fontWeight: 600 },
+      h6: { fontFamily: typography.heading, fontWeight: 600 },
       button: {
         fontFamily: typography.body,
         textTransform: "none",
@@ -98,7 +98,7 @@ export function createNovalithMuiTheme(mode = "light") {
           },
           containedPrimary: {
             "&:hover": {
-              boxShadow: "0 8px 20px rgba(37, 99, 235, 0.18)",
+              boxShadow: "none",
             },
           },
         },
@@ -181,4 +181,4 @@ export function createNovalithMuiTheme(mode = "light") {
   });
 }
 
-export default createNovalithMuiTheme("light");
+export default createSparquillMuiTheme("light");

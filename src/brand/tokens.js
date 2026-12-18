@@ -1,20 +1,20 @@
 export const colors = {
-  primary: "#2563EB",
-  secondary: "#7C3AED",
-  accent: "#06B6D4",
-  success: "#10B981",
-  warning: "#F59E0B",
-  danger: "#EF4444",
-  background: "#F8FAFC",
-  backgroundDark: "#0F172A",
+  primary: "#0F7A5F",
+  secondary: "#52615A",
+  accent: "#1F6F8B",
+  success: "#2E8540",
+  warning: "#B7791F",
+  danger: "#C8372D",
+  background: "#F7F6F2",
+  backgroundDark: "#16191D",
   surface: "#FFFFFF",
-  surfaceDark: "#1E293B",
-  border: "#E2E8F0",
-  borderDark: "#334155",
-  textPrimary: "#0F172A",
-  textSecondary: "#64748B",
-  textPrimaryDark: "#F8FAFC",
-  textSecondaryDark: "#94A3B8",
+  surfaceDark: "#1F2328",
+  border: "#E3E1DB",
+  borderDark: "#353b43",
+  textPrimary: "#16191D",
+  textSecondary: "#5F6368",
+  textPrimaryDark: "#F7F6F2",
+  textSecondaryDark: "#A0A7AF",
 };
 
 export const spacing = {
@@ -44,11 +44,11 @@ export const radius = {
 };
 
 export const shadow = {
-  xs: "0 1px 2px rgba(15, 23, 42, 0.04)",
-  sm: "0 2px 8px rgba(15, 23, 42, 0.06)",
-  md: "0 8px 24px rgba(15, 23, 42, 0.08)",
-  lg: "0 16px 40px rgba(15, 23, 42, 0.10)",
-  focus: "0 0 0 3px rgba(37, 99, 235, 0.25)",
+  xs: "0 1px 2px rgba(22, 25, 29, 0.04)",
+  sm: "0 2px 8px rgba(22, 25, 29, 0.06)",
+  md: "0 8px 24px rgba(22, 25, 29, 0.08)",
+  lg: "0 16px 40px rgba(22, 25, 29, 0.10)",
+  focus: "0 0 0 3px rgba(15, 122, 95, 0.25)",
 };
 
 export const motion = {
@@ -59,9 +59,9 @@ export const motion = {
 };
 
 export const typography = {
-  heading: '"Manrope", "Segoe UI", sans-serif',
-  body: '"Inter", "Segoe UI", sans-serif',
-  mono: '"JetBrains Mono", ui-monospace, monospace',
+  heading: '"Host Grotesk", "Segoe UI", sans-serif',
+  body: '"Host Grotesk", "Segoe UI", sans-serif',
+  mono: '"Atkinson Hyperlegible Mono", ui-monospace, monospace',
   scale: {
     xs: "0.75rem",
     sm: "0.875rem",
@@ -76,31 +76,30 @@ export const typography = {
 };
 
 export const company = {
-  name: "Novalith Labs",
-  shortName: "Novalith",
-  tagline: "Software that compounds clarity.",
+  name: "Sparquill",
+  shortName: "Sparquill",
+  tagline: "Software for online sellers and growing businesses",
 };
 
 export const products = {
-  novaflow: {
-    name: "NovaFlow",
-    tagline: "Inventory operations, clarified.",
-    logoSrc: "/brand/novaflow.svg",
-    markSrc: "/brand/novaflow-mark.svg",
+  stock: {
+    name: "Sparquill Stock",
+    tagline: "Know who has what",
+    logoSrc: "/brand/stock.svg",
   },
-  novacart: {
-    name: "NovaCart",
-    tagline: "Commerce without friction.",
-    logoSrc: "/brand/novacart.svg",
+  shop: {
+    name: "Sparquill Shop",
+    tagline: "An online shop with its admin built in",
+    logoSrc: "/brand/shop.svg",
   },
-  novahire: {
-    name: "NovaHire",
-    tagline: "Hiring with precision.",
-    logoSrc: "/brand/novahire.svg",
+  talent: {
+    name: "Sparquill Talent",
+    tagline: "Post jobs, track applicants and book interviews",
+    logoSrc: "/brand/talent.svg",
   },
 };
 
-export const currentProduct = products.novaflow;
+export const currentProduct = products.stock;
 
 const tokens = {
   colors,

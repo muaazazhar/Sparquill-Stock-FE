@@ -67,7 +67,7 @@ const ComplaintDetails = () => {
                 <Button
                   variant="contained"
                   sx={complaintButton}
-                  color="success"
+                  color="primary"
                   onClick={handleClick}
                 >
                   mark as resolved

@@ -3,7 +3,7 @@ const mainDiv = {
     flexDirection: "column",
     backgroundColor: "background.paper",
     borderRadius: {md: "10px", xs: "none"},
-    boxShadow: {md: "1px 1px 10px 1px grey", xs: "none"},
+    border: 1, borderColor: "divider",
     width: {md: "90%", xs: "100%"},
     margin: "auto",
     position: "relative",
@@ -39,7 +39,7 @@ CancelButton = {
   right: "10%",
 },
 SaveButton = {
-  backgroundColor: "#00A572",
+  backgroundColor: "primary.main",
   width: "5%",
   height: "3%",
   padding: "0.8%",

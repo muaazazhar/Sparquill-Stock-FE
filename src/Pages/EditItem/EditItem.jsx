@@ -89,7 +89,7 @@ const EditItem = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form={"item-form"}
           type="submit"
@@ -147,7 +147,7 @@ const EditItem = () => {
           <Button
             sx={depriciationButton}
             variant="contained"
-            color="success"
+            color="primary"
             onClick={calculateDepreciation}
           >
             Calculate Depreciation

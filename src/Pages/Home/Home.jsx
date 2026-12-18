@@ -1,8 +1,16 @@
 import { Box, Button, Container, Stack, Typography } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
-import { BrandLogo, company, currentProduct } from "../../brand";
-import { motion } from "framer-motion";
+import { BrandLogo, company } from "../../brand";
 import "./home.css";
+
+/** Sample rows for the product preview. */
+const SAMPLE_ITEMS = [
+  { item: "Dell Latitude 5540", department: "Warehouse Operations", holder: "Sofia Alvarez", status: "With employee", tone: "out" },
+  { item: "Zebra DS2208 scanner", department: "Fleet Maintenance", holder: "Ava Thompson", status: "Return requested", tone: "wait" },
+  { item: "Uplift V2 desk", department: "IT & Infrastructure", holder: "Liam Brooks", status: "With employee", tone: "out" },
+  { item: "MacBook Pro 14", department: "Procurement", holder: "Unassigned", status: "In storage", tone: "in" },
+  { item: "Microsoft 365 licence", department: "IT & Infrastructure", holder: "Ethan Cole", status: "With employee", tone: "out" },
+];
 
 const Home = () => {
   return (
@@ -16,8 +24,8 @@ const Home = () => {
             py: 3,
           }}
         >
-          <BrandLogo product="novaflow" size={40} />
-          <Stack direction="row" spacing={1.5}>
+          <BrandLogo product="stock" size={40} />
+          <Stack direction="row" spacing={1.5} sx={{ whiteSpace: "nowrap" }}>
             <Button component={RouterLink} to="/login" color="inherit">
               Sign in
             </Button>
@@ -26,6 +34,7 @@ const Home = () => {
               to="/register"
               variant="contained"
               color="primary"
+              sx={{ display: { xs: "none", sm: "inline-flex" } }}
             >
               Request access
             </Button>
@@ -33,14 +42,10 @@ const Home = () => {
         </Box>
 
         <Box
-          component={motion.div}
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           sx={{
             minHeight: { xs: "70vh", md: "76vh" },
             display: "grid",
-            gridTemplateColumns: { xs: "1fr", md: "1.1fr 0.9fr" },
+            gridTemplateColumns: { xs: "1fr", md: "5fr 6fr" },
             gap: { xs: 4, md: 8 },
             alignItems: "center",
             py: { xs: 5, md: 8 },
@@ -48,23 +53,17 @@ const Home = () => {
         >
           <Box>
             <Typography
-              variant="overline"
-              sx={{ color: "primary.main", fontWeight: 700 }}
-            >
-              {company.name}
-            </Typography>
-            <Typography
-              variant="h2"
+              component="h1"
               sx={{
-                fontSize: { xs: 36, md: 56 },
-                fontWeight: 800,
-                letterSpacing: "-0.04em",
-                mb: 2,
-                maxWidth: 560,
-                mt: 1,
+                fontSize: { xs: 40, md: 58 },
+                fontWeight: 500,
+                lineHeight: 1.04,
+                letterSpacing: "-0.035em",
+                mb: 2.5,
+                textWrap: "balance",
               }}
             >
-              {currentProduct.name}
+              Know who has every laptop, scanner and desk
             </Typography>
             <Typography
               sx={{
@@ -75,8 +74,8 @@ const Home = () => {
                 lineHeight: 1.7,
               }}
             >
-              {currentProduct.tagline} Track assets, vendors, requests, and
-              complaints in one calm workspace built for operations teams.
+              Record each item once, assign it to an employee, and handle requests,
+              returns and complaints from the same list.
             </Typography>
             <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
               <Button
@@ -100,25 +99,23 @@ const Home = () => {
             </Stack>
           </Box>
 
-          <Box className="nf-home__panel">
-            <Box className="nf-home__card nf-home__card--primary">
-              <Typography variant="overline" sx={{ opacity: 0.8 }}>
-                Product family
-              </Typography>
-              <Typography variant="h4" sx={{ mt: 1, fontWeight: 800 }}>
-                Part of Novalith Labs
-              </Typography>
-              <Typography sx={{ mt: 1.5, maxWidth: 300, opacity: 0.85 }}>
-                Same design language as NovaCart and NovaHire: shared marks,
-                tokens, and interaction patterns.
-              </Typography>
-            </Box>
-            <Box className="nf-home__card">
-              <BrandLogo product="novacart" size={28} />
-            </Box>
-            <Box className="nf-home__card">
-              <BrandLogo product="novahire" size={28} />
-            </Box>
+          <Box
+            className="nf-home__panel"
+            role="img"
+            aria-label="Inventory list showing each item, who has it and its status"
+          >
+            {SAMPLE_ITEMS.map((row) => (
+              <Box key={row.item} className="nf-home__row">
+                <Box>
+                  <span className="nf-home__item">{row.item}</span>
+                  <span className="nf-home__meta">{row.department}</span>
+                </Box>
+                <Box className="nf-home__holder">
+                  <span className="nf-home__name">{row.holder}</span>
+                  <span className={`nf-home__status nf-home__status--${row.tone}`}>{row.status}</span>
+                </Box>
+              </Box>
+            ))}
           </Box>
         </Box>
       </Container>
@@ -133,8 +130,7 @@ const Home = () => {
           fontSize: 14,
         }}
       >
-        © {new Date().getFullYear()} {company.name}. {currentProduct.name}{" "}
-        inventory operations.
+        © {new Date().getFullYear()} {company.name}
       </Box>
     </Box>
   );

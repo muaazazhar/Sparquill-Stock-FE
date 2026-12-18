@@ -133,7 +133,7 @@ const AccessRequests = () => {
           <Button
             size="small"
             variant="outlined"
-            color="success"
+            color="primary"
             onClick={() => handleMark("Fulfilled")}
           >
             Mark fulfilled

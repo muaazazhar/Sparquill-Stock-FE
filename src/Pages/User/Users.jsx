@@ -67,7 +67,7 @@ const Users = () => {
         <Box component="form" sx={searchStyles}>
           <InputBase
             sx={{ textAlign: "center" }}
-            placeholder="Search something..."
+            placeholder="Search"
             value={search}
             onChange={handleSearch}
           />
@@ -92,7 +92,6 @@ const Users = () => {
           startIcon={<AddIcon />}
           size="large"
           sx={addButton}
-          color="success"
           variant="contained"
           disableElevation
           onClick={() => {
@@ -100,7 +99,7 @@ const Users = () => {
           }}
         >
           {" "}
-          ADD
+          Add
         </Button>
       </Box>
       <Tables

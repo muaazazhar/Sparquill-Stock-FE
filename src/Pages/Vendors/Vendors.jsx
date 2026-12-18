@@ -72,7 +72,7 @@ const Vendors = () => {
         <Box component="form" sx={searchStyles}>
           <InputBase
             sx={{ textAlign: "center", m: 1 }}
-            placeholder="Search something..."
+            placeholder="Search"
             value={search}
             onChange={handleSearch}
           />
@@ -103,14 +103,13 @@ const Vendors = () => {
           startIcon={<AddIcon />}
           size="large"
           sx={addButton}
-          color="success"
           variant="contained"
           onClick={() => {
             navigate("create");
           }}
         >
           {" "}
-          ADD
+          Add
         </Button>
       </Box>
       <Tables

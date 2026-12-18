@@ -81,7 +81,7 @@ const CreateOrg = ( ) => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={SaveButton}
           type="submit"
         >

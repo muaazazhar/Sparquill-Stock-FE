@@ -1,6 +1,6 @@
 import { Box, Typography } from "@mui/material";
 import { motion } from "framer-motion";
-import { company, currentProduct } from "../tokens";
+import { currentProduct } from "../tokens";
 
 const LoadingLogo = ({ label = currentProduct.name, fullscreen = false }) => {
   return (
@@ -17,24 +17,21 @@ const LoadingLogo = ({ label = currentProduct.name, fullscreen = false }) => {
     >
       <Box
         component={motion.img}
-        src="/brand/loading-logo.svg"
+        src="/brand/stock.svg"
         alt=""
         width={56}
         height={56}
-        animate={{ rotate: [0, 8, -8, 0], scale: [1, 1.04, 1] }}
+        animate={{ opacity: [0.6, 1, 0.6] }}
         transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
       />
       <Typography
         sx={{
-          fontFamily: '"Manrope", sans-serif',
+          fontFamily: '"Host Grotesk", sans-serif',
           fontWeight: 700,
           letterSpacing: "-0.03em",
         }}
       >
         {label}
-      </Typography>
-      <Typography variant="caption" color="text.secondary">
-        {company.name}
       </Typography>
     </Box>
   );

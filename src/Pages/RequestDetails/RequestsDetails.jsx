@@ -69,7 +69,7 @@ const RequestDetails = () => {
                   <Button
                     variant="contained"
                     sx={acceptButton}
-                    color="success"
+                    color="primary"
                     disabled={requestData.requestDetail.status !== "Pending"}
                     onClick={()=>{
                       dispatch(editRequest({id, formData:{status: "Approved"}}))

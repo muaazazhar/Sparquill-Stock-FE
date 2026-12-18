@@ -38,7 +38,7 @@ const Organizations = () => {
         <Box component="form" sx={searchStyles}>
           <InputBase
             sx={{ textAlign: "center", m: 1 }}
-            placeholder="Search something..."
+            placeholder="Search"
             value={search}
             onChange={(e) => {
               setLocation("")
@@ -70,12 +70,11 @@ const Organizations = () => {
           startIcon={<AddIcon />}
           size="large"
           sx={addButton}
-          color="success"
           variant="contained"
           onClick={handleAdd}
         >
           {" "}
-          ADD
+          Add
         </Button>
       </Box>
       <Tables

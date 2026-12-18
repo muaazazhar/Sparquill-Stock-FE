@@ -1,15 +1,5 @@
 #stats-card {
   border: 1px solid var(--nl-color-border);
   border-radius: var(--nl-radius-xl);
-  box-shadow: var(--nl-shadow-sm);
   background: var(--nl-color-surface);
-  min-width: 200px;
-  flex: 1;
-  transition: box-shadow var(--nl-motion-normal) var(--nl-motion-ease),
-    transform var(--nl-motion-normal) var(--nl-motion-ease);
-}
-
-#stats-card:hover {
-  box-shadow: var(--nl-shadow-md);
-  transform: translateY(-2px);
 }

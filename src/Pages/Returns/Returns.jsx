@@ -35,7 +35,7 @@ const Returns = () => {
           <InputBase
             sx={{ textAlign: "center", m: 1 }}
             value={search}
-            placeholder="Search something..."
+            placeholder="Search"
             onChange={(e) => {
               setSearch(e.target.value);
               setStatusSelect("")

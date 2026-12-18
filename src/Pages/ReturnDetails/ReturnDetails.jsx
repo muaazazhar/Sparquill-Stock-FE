@@ -72,7 +72,7 @@ const ReturnDetails = () => {
             <Button
               variant="contained"
               sx={acceptButton}
-              color="success"
+              color="primary"
               disabled={requestDetail.status !== "Pending"}
               onClick={() => {
                 dispatch(

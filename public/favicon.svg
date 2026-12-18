@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#2563EB"/>
-  <path
-    d="M16 5.5L26.5 11.5v9L16 26.5 5.5 20.5v-9L16 5.5Z"
-    stroke="#FFFFFF"
-    stroke-width="1.75"
-    stroke-linejoin="round"
-    stroke-linecap="round"
-  />
-  <path
-    d="M11.5 20.5V12.5L16 15.5L20.5 12.5V20.5"
-    stroke="#FFFFFF"
-    stroke-width="1.75"
-    stroke-linejoin="round"
-    stroke-linecap="round"
-  />
-  <circle cx="16" cy="16.25" r="1.25" fill="#06B6D4"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Sparquill Stock</title><rect width="64" height="64" rx="16" fill="#0F7A5F"/><path transform="translate(14.6 3.4) scale(.58)" d="M30 12C32 26 36 30 50 32C36 34 32 38 30 52C28 38 24 34 10 32C24 30 28 26 30 12Z" fill="#9FE1CB"/><rect x="12" y="35" width="18.5" height="17" rx="3" fill="#FFFFFF"/><rect x="33.5" y="35" width="18.5" height="17" rx="3" fill="#FFFFFF"/></svg>

@@ -10,7 +10,8 @@ const BarChart = (props) => {
   const surface = theme.palette.background.paper;
   const textPrimary = theme.palette.text.primary;
   const textSecondary = theme.palette.text.secondary;
-  const grid = isDark ? "#334155" : "#e2e8f0";
+  const primary = theme.palette.primary.main;
+  const grid = isDark ? "#353b43" : "#e3e1db";
   const [loading, setLoading] = useState(true);
 
   const hasSeries =
@@ -27,16 +28,9 @@ const BarChart = (props) => {
   }, [props.data]);
 
   const options = useMemo(() => {
-    const colors = props.dualLineChart ? ["#2563EB", "#10B981"] : ["#2563EB"];
+    const colors = props.dualLineChart ? [primary, "#B7791F"] : [primary];
 
     return {
-      title: "Analytics",
-      titleTextStyle: {
-        color: textPrimary,
-        fontSize: 16,
-        bold: true,
-        fontName: "Manrope",
-      },
       colors,
       width: "100%",
       height: 420,
@@ -55,23 +49,23 @@ const BarChart = (props) => {
         width: "80%",
         height: "70%",
         left: "12%",
-        top: "15%",
+        top: props.dualLineChart ? "15%" : "5%",
       },
       legend: {
         position: props.dualLineChart ? "top" : "none",
         textStyle: {
           color: textPrimary,
-          fontName: "Inter",
+          fontName: "Host Grotesk",
         },
       },
       hAxis: {
-        textStyle: { color: textSecondary, fontName: "Inter" },
+        textStyle: { color: textSecondary, fontName: "Host Grotesk" },
         titleTextStyle: { color: textSecondary },
         gridlines: { color: "transparent" },
         baselineColor: grid,
       },
       vAxis: {
-        textStyle: { color: textSecondary, fontName: "Inter" },
+        textStyle: { color: textSecondary, fontName: "Host Grotesk" },
         titleTextStyle: { color: textSecondary },
         gridlines: { color: grid, count: 5 },
         minorGridlines: { color: "transparent" },
@@ -83,7 +77,7 @@ const BarChart = (props) => {
         textStyle: { color: textPrimary },
       },
     };
-  }, [grid, props.dualLineChart, surface, textPrimary, textSecondary]);
+  }, [grid, primary, props.dualLineChart, surface, textPrimary, textSecondary]);
 
   return (
     <Box

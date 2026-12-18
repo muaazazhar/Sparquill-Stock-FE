@@ -9,35 +9,34 @@ export const panel = {
   color: "text.primary",
   flexDirection: "column",
   justifyContent: "center",
+  py: 2,
   border: 1,
   borderColor: "divider",
-  borderRadius: "20px",
-  boxShadow: { md: 1, xs: "none" },
+  borderRadius: "16px",
 };
 
 export const pageHeader = {
   fontSize: "2em",
   fontWeight: 600,
-  margin: "1%",
+  width: "95%",
+  margin: "8px auto",
   color: "text.primary",
 };
 
 export const statsRow = {
-  display: "flex",
-  flexWrap: "wrap",
+  display: "grid",
+  gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
+  gap: 2,
   width: "95%",
-  margin: "auto",
-  justifyContent: "space-evenly",
-  borderBottom: 1,
-  borderColor: "divider",
+  margin: "8px auto 24px",
 };
 
 export const tableHeaderRow = {
   display: "flex",
   justifyContent: "space-between",
   alignItems: "center",
-  width: "90%",
-  margin: "1% auto",
+  width: "95%",
+  margin: "16px auto",
   color: "text.primary",
 };
 
@@ -60,6 +59,5 @@ export const contentPanel = {
   color: "text.primary",
   border: 1,
   borderColor: "divider",
-  borderRadius: "20px",
-  boxShadow: { md: 1, xs: "none" },
+  borderRadius: "16px",
 };

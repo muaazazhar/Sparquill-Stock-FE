@@ -30,9 +30,9 @@ const superAdminRoutes = [
   },
   dashboardRoute = "/dashboard",
   brand = {
-    company: "Novalith Labs",
-    name: "NovaFlow",
-    tagline: "Inventory operations, clarified.",
+    company: "Sparquill",
+    name: "Sparquill Stock",
+    tagline: "Know who has what",
   };
 
 export {

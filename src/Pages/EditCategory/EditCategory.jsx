@@ -51,7 +51,7 @@ const EditCategory = () => {
       </Button>
       <Button
         variant="contained"
-        color="success"
+        color="primary"
         sx={saveButton}
         form="category-edit"
         type="submit"

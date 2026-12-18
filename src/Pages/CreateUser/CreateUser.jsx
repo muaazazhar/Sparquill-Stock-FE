@@ -105,7 +105,7 @@ const CreateUser = ({ user }) => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={registerSaveButton}
           type="submit"
         >
@@ -154,7 +154,7 @@ const CreateUser = ({ user }) => {
       <Input
         name={"privateEmail"}
         label={"Personal email"}
-        placeHolder={"Where NovaFlow should send the welcome email"}
+        placeHolder={"Where Sparquill Stock should send the welcome email"}
         value={formData.privateEmail}
         setFormData={setFormData}
         formData={formData}
@@ -196,13 +196,13 @@ const CreateUser = ({ user }) => {
         </Typography>
         <Typography variant="caption">
           These login credentials are emailed to the personal email above with a
-          branded NovaFlow welcome message.
+          branded Sparquill Stock welcome message.
         </Typography>
       </Box>
       <Input
         name={"email"}
         label={"Login email"}
-        placeHolder={"Login email for NovaFlow"}
+        placeHolder={"Login email for Sparquill Stock"}
         divider={false}
         value={formData.email}
         setFormData={setFormData}

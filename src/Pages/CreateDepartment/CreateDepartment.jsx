@@ -68,7 +68,7 @@ const CreateDepartment = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form="department-form"
           type="submit"

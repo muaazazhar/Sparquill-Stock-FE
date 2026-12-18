@@ -9,7 +9,7 @@
     width: 60%;
     border-radius: 10px;
     height: 3em;
-    border: 1px solid lightgrey;
+    border: 1px solid var(--nl-color-border);
 }
 .input-fields .input-with-toggle{
     position: relative;
@@ -31,15 +31,15 @@
     padding: 0.25em;
     border: none;
     background: transparent;
-    color: #64748b;
+    color: #5f6368;
     cursor: pointer;
 }
 .input-fields .password-toggle:hover{
-    color: #0f172a;
+    color: #16191d;
 }
 .input-fields textarea{
     border-radius: 10px;
-    border: 1px solid lightgrey;
+    border: 1px solid var(--nl-color-border);
     resize: none;
 }
 @media screen and (max-width: 600px)  {

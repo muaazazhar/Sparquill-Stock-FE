@@ -12,19 +12,19 @@
 }
 
 .table-container {
-  max-width: 95%;
+  width: 100%;
   border-radius: 10px;
   background: var(--nl-color-surface);
   border: 1px solid var(--nl-color-border);
 }
 
 .table-head {
-  background-color: var(--nl-color-primary) !important;
+  background-color: var(--nl-color-background) !important;
 }
 
 .table-head .table-cell,
 .table-head .MuiTableCell-root {
-  color: #ffffff !important;
+  color: var(--nl-color-text-secondary) !important;
   font-weight: 600;
   white-space: nowrap;
   line-height: 1.4;

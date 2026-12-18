@@ -73,7 +73,7 @@ const CreateRequest = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form={"request-form"}
           type="submit"

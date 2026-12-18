@@ -38,7 +38,7 @@ const Department = () => {
         <Box component="form" sx={searchStyles}>
           <InputBase
             sx={{ textAlign: "center", m: 1 }}
-            placeholder="Search something..."
+            placeholder="Search"
             value={search}
             onChange={(e) => {
               setSearch(e.target.value)
@@ -57,7 +57,6 @@ const Department = () => {
           startIcon={<AddIcon />}
           size="large"
           sx={addButton}
-          color="success"
           variant="contained"
           disableElevation
           onClick={() => {
@@ -65,7 +64,7 @@ const Department = () => {
           }}
         >
           {" "}
-          ADD
+          Add
         </Button>
       </Box>
       <Divider sx={divider} />

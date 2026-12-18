@@ -64,19 +64,19 @@ const Register = () => {
   return (
     <div className="login-main">
       <Box className="login-panel">
-        <BrandLogo product="novaflow" size={40} />
+        <BrandLogo product="stock" size={40} />
         <Typography sx={{ mt: 3, mb: 1, fontWeight: 800 }} variant="h4">
           Request access
         </Typography>
         <Typography color="text.secondary" sx={{ mb: 3 }}>
-          NovaFlow accounts are provisioned by your organization administrator.
-          Share your details and we will route the request through Novalith Labs.
+          Sparquill Stock accounts are provisioned by your organization administrator.
+          Share your details and we will route the request through Sparquill.
         </Typography>
         {submitted ? (
           <Alert severity="success" sx={{ mb: 2 }}>
             Thanks, {formData.name}. Your access request for{" "}
             {formData.organization} has been recorded. Check your inbox for a
-            NovaFlow confirmation email. An administrator will create your
+            Sparquill Stock confirmation email. An administrator will create your
             account and send sign-in details when approved.
           </Alert>
         ) : (

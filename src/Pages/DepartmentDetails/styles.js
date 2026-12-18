@@ -4,7 +4,7 @@ const mainDiv = {
     width: {md: "95%", xs: "auto"},
     margin: {md: "auto", xs: "0"},
     backgroundColor: "background.paper",
-    boxShadow: {md: "1px 0px 20px 1px grey", xs:"none"},
+    border: 1, borderColor: "divider",
     borderRadius: "10px",
     padding: "1%"
 }, header = {

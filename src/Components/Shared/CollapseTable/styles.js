@@ -1,11 +1,11 @@
 const tableHead = {
-    backgroundColor: "#007AFF"
+    backgroundColor: "primary.main"
 },
 tableHeaderCell = {
     color: "white"
 },
 nestedTableCell = {
-    color: "#007AFF"
+    color: "primary.main"
 },
 tableContainer ={
     borderRadius: "10px",

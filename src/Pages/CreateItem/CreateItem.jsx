@@ -71,7 +71,7 @@ const CreateItem = () => {
         </Button>
         <Button
           variant="contained"
-          color="success"
+          color="primary"
           sx={saveButton}
           form={"item-form"}
           type="submit"

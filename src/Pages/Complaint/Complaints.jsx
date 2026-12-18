@@ -56,7 +56,7 @@ const Complaints = () => {
               <Box component="form" sx={complaintSearchStyles}>
                 <InputBase
                   sx={{ textAlign: "center", m: 1 }}
-                  placeholder="Search something..."
+                  placeholder="Search"
                   value={search}
                   onChange={(e) => {
                     setSearch(e.target.value);
@@ -114,7 +114,7 @@ const Complaints = () => {
                 startIcon={<AddIcon />}
                 size="large"
                 sx={addButton}
-                color="success"
+                color="primary"
                 variant="contained"
                 onClick={() => {
                   navigate("create");

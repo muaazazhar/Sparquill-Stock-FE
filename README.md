@@ -1,6 +1,6 @@
-# NovaFlow Web
+# Sparquill Stock Web
 
-React frontend for the NovaFlow inventory operations platform by Novalith Labs.
+React frontend for the Sparquill Stock inventory operations platform by Sparquill.
 
 ## Scripts
 
@@ -20,12 +20,12 @@ Copy `.env.example` to `.env`:
 
 ## Brand system
 
-Novalith Labs design language lives in [`src/brand/`](./src/brand/README.md):
+Sparquill design language lives in [`src/brand/`](./src/brand/README.md):
 
 - Company + product SVG logos in `public/brand/`
 - Design tokens (colors, type, spacing, radius, shadow, motion)
 - Ant Design + MUI light/dark themes via `BrandThemeProvider`
-- Favicon, loading mark, and compact NovaFlow mark
+- Favicon, loading mark, and compact Sparquill Stock mark
 
 ## Deployment
 

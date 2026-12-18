@@ -66,7 +66,6 @@ const SuperAdminDashboard = () => {
               ? orgData.currentMonthCount
               : "0"
           } new organizations this month`}
-          color={"success"}
         />
         <Cards
           title={"Admins"}
@@ -76,7 +75,6 @@ const SuperAdminDashboard = () => {
               ? userData.currentMonthCount
               : "0"
           } new admins this month`}
-          color={"success"}
         />
         <Cards
           title={"Pending Complaints"}
@@ -90,7 +88,6 @@ const SuperAdminDashboard = () => {
               ? complaintData.currentMonthPendingCount
               : "0"
           } pending complaints this month`}
-          color={"error"}
         />
         <Cards
           title={"Access Requests"}
@@ -98,7 +95,6 @@ const SuperAdminDashboard = () => {
           info={`${
             accessRequestData?.total ? accessRequestData.total : "0"
           } total signup requests`}
-          color={"warning"}
         />
         <Cards
           title={"Resolved Complaints"}
@@ -111,14 +107,13 @@ const SuperAdminDashboard = () => {
             complaintData.currentMonthResolvedCount
               ? complaintData.currentMonthResolvedCount
               : "0"
-          } resolved Complaints this month`}
-          color={"success"}
+          } resolved complaints this month`}
         />
       </Box>
       <Box sx={tableDiv}>
-        <Typography variant="p">Pending access requests</Typography>
+        <Typography variant="p">Added per month</Typography>
         <Link className="admin-all-link" to="/access-requests">
-          See all
+          See access requests
         </Link>
       </Box>
       <Box sx={tabsDiv}>

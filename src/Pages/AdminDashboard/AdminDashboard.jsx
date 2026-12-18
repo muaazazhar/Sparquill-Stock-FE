@@ -46,32 +46,28 @@ const AdminDashboard = () => {
           amount={userData?.totalCount ? userData.totalCount : "0"}
           info={`${
             userData?.currentMonthCount ?? "0"
-          } New Employees added this month`}
-          color={"success"}
+          } new employees this month`}
         />
         <Cards
           title={"Inventory Items"}
           amount={itemData?.totalCount ? itemData.totalCount : "0"}
           info={`${
             itemData?.currentMonthCount ?? "0"
-          } New Items added this month`}
-          color={"success"}
+          } new items this month`}
         />
         <Cards
           title={"Vendors"}
           amount={vendorData?.totalCount ? vendorData.totalCount : "0"}
           info={`${
             vendorData?.currentMonthCount ?? "0"
-          } New Vendors added this month`}
-          color={"success"}
+          } new vendors this month`}
         />
         <Cards
           title={"Categories"}
           amount={categoryData?.totalCount ? categoryData.totalCount : "0"}
           info={`${
             categoryData?.currentMonthCount ?? "0"
-          } New Categories added this month`}
-          color={"success"}
+          } new categories this month`}
         />
       </Box>
       <Box
@@ -82,7 +78,8 @@ const AdminDashboard = () => {
           flexWrap: { xs: "wrap", md: "nowrap" },
         }}
       >
-        <Box sx={{ width: "50%" }}>
+        <Box sx={{ width: { xs: "100%", md: "50%" } }}>
+          <Typography sx={{ fontWeight: 600, px: 1 }}>Items by category</Typography>
           <BarChart
             dualLineChart
             data={mapData({
@@ -95,7 +92,8 @@ const AdminDashboard = () => {
             })}
           />
         </Box>
-        <Box sx={{ width: "50%" }}>
+        <Box sx={{ width: { xs: "100%", md: "50%" } }}>
+          <Typography sx={{ fontWeight: 600, px: 1 }}>Complaints per month</Typography>
           <BarChart
             dualLineChart
             data={mapData({
