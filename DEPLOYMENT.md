@@ -7,7 +7,7 @@ Deploy the Sparquill Stock web app (this repo) alongside the Sparquill Stock API
 | Service | Platform |
 | --- | --- |
 | Frontend | Vercel |
-| Backend API | Railway (see NovaFlow-BE/DEPLOYMENT.md) |
+| Backend API | Railway (see Sparquill-Stock-BE/DEPLOYMENT.md) |
 | Database | Railway Postgres or Neon |
 
 ## Frontend on Vercel
